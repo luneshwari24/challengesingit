@@ -1,6 +1,5 @@
 # app.py
-
-a = 36
+a = 79
 b = 35
 
 result = a + b
